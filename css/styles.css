@@ -1,0 +1,20 @@
+.navbar-btn:hover {
+  cursor: pointer;
+  color: #23c4b3;
+  font-weight: bold;
+}
+
+.text-teal {
+  color: #23c4b3;
+}
+
+.teal-list {
+  list-style-type: decimal-leading-zero;
+
+  li {
+    border: #23c4b3 solid 3px;
+    padding: 0.75rem;
+    border-radius: 1rem;
+    margin-bottom: 0.5rem;
+  }
+}
